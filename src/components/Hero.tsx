@@ -17,18 +17,7 @@ function AnimatedLetter({ char, index }: { char: string; index: number }) {
         ease: [0.16, 1, 0.3, 1],
       }}
     >
-      <motion.span
-        className="inline-block"
-        animate={{ y: [0, -14, 0], rotate: [0, -1.2, 0] }}
-        transition={{
-          duration: 7,
-          repeat: Infinity,
-          ease: "easeInOut",
-          delay: 1.4 + index * 0.22,
-        }}
-      >
-        {char}
-      </motion.span>
+      {char}
     </motion.span>
   );
 }
@@ -76,12 +65,13 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="text-sm md:text-base tracking-[0.2em] uppercase text-white/50 mb-6"
+          className="text-xs sm:text-sm md:text-base tracking-[0.15em] sm:tracking-[0.2em] uppercase text-white/50 mb-6"
         >
-          Publicista · Filmmaker · 13 años de experiencia
+          Publicista · Filmmaker ·{" "}
+          <span className="whitespace-nowrap">13 años de experiencia</span>
         </motion.p>
         <h1
-          className="font-display text-[16vw] sm:text-[14vw] md:text-[9vw] leading-[0.95] tracking-tight pt-16 md:pt-0"
+          className="font-display text-[16vw] sm:text-[14vw] md:text-[9vw] leading-[0.95] tracking-tight"
         >
           {Array.from("Ideas que").map((char, i) => (
             <AnimatedLetter key={`l1-${i}`} char={char} index={i} />
