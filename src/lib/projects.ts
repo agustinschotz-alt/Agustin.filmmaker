@@ -253,6 +253,17 @@ export const projects: Project[] = [
     video: "/videos/dove-movistar-arena.mp4",
   },
   {
+    slug: "kerastase",
+    title: "Kérastase",
+    client: "Kérastase",
+    category: "Edición",
+    year: "2023",
+    description: "Story con relato para los productos de Kerastasse.",
+    gradient: "from-[#1a1206] via-[#caa15a] to-[#05030a]",
+    image: "/images/kerastase.png",
+    video: "/videos/kerastase.mp4",
+  },
+  {
     slug: "monster",
     title: "Monster",
     client: "Monster Energy",
